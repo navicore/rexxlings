@@ -16,6 +16,6 @@ toml = "1.0"
 serde = { version = "1", features = ["derive"] }
 colored = "3"
 ctrlc = "3"
-notify = "8"
+notify = "9"
 notify-debouncer-mini = "0.8"
 include_dir = "0.7"
